@@ -1,6 +1,8 @@
+"""One-line laugh-off entry: a smart speaker takes a joke personally."""
+
 import os
 
-LINE = "I told my smart speaker a joke. It paused, updated its firmware, then filed a restraining order."
+LINE = "I told my smart speaker a joke. It paused, updated its firmware, and filed a restraining order."
 
 
 def main():
